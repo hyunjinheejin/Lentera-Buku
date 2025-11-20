@@ -1,0 +1,294 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+.medsos{
+    padding: 5px 0;
+    background-color: brown;
+}
+.medsos ul li{
+    display: inline-block;
+    color: azure;
+    margin-right: 10px;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+header{
+
+}
+header h1{
+    float: left;
+    padding: 15px 0;
+    color: brown;
+}
+header ul{
+    float: right;
+}
+header ul li{
+    display: inline-block;
+}
+header ul li a{
+    padding: 25px 20px;
+    display: inline-block;
+}
+header ul li a:hover{
+    background-color: #a52a2a;
+    color: azure;
+}
+.active{
+    background-color: brown;
+    color: azure;
+}
+.banner{
+    height: 60vh;
+    width: 210vh;
+    display: inline-block;
+    background-image: url(banner.jpeg);
+    background-size: cover;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner:after{
+    content: " ";
+    display: block;
+    position: absolute;
+    top: "0";
+    left: "0";
+    right: "0";
+    bottom: "0";
+    background-color: rgba(165, 42, 42);
+}
+.banner h2{
+    color: #fff;
+    z-index: 1;
+    padding: 20px 25px;
+    border: 3px solid #fff;
+}
+section{
+    padding: 50px 0;
+}
+section h3{
+    text-align: center;
+    padding: 20px 0;
+    color: #a52a2a;
+}
+.about p{
+    color: black;
+    word-spacing: ;
+}
+footer{
+    padding: 30px 0;
+    background-color: #a52a2a;
+    color: black;
+    text-align: center;
+}
+.services{
+    background-color: #f9f9f9;
+}
+.box{
+    color: #a52a2a;
+}
+.box:after{
+    content: " ";
+    display: block;
+    clear: both;
+}
+.box .col-4{
+    width: 25%;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    float: left;
+}
+.icon{
+    width: 70px;
+    height: 70px;
+    border: 1px solid;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 70px;
+    font-size: 20px;
+    margin: 0 auto;
+}
+.box .col-4 h4{
+    margin: 20px 0;
+}
+/* --- GRID PRODUK RESPONSIF --- */
+.services .box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.services .col-4 {
+    width: 22%;
+    min-width: 200px;
+    background: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.services .col-4:hover {
+    transform: scale(1.05);
+}
+
+/* gambar otomatis menyesuaikan */
+.service-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* --- CART ICON IN H4 --- */
+.col-4 h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-btn {
+    color: #222;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.cart-btn:hover {
+    color: #ff4500;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+/* tablet */
+@media (max-width: 768px) {
+    .services .col-4 {
+        width: 45%;
+    }
+}
+
+/* HP */
+@media (max-width: 480px) {
+    .services .col-4 {
+        width: 90%;
+    }
+}
+
+/* Container kotak reservasi */
+.reservation-box {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    background: #f8f8f8;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Judul reservation */
+.reservation-box h4 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Label */
+.reservation-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Input, textarea */
+.reservation-box input,
+.reservation-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Textarea tinggi sedang */
+.reservation-box textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* Tombol submit */
+.send-btn {
+    width: 100%;
+    padding: 12px;
+    background: #ff9800;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover tombol */
+.send-btn:hover {
+    background: #e68900;
+}
+/* Sembunyikan checkbox */
+.toggle-deskripsi {
+    display: none;
+}
+
+/* Deskripsi default tersembunyi */
+.deskripsi {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    background: #f5f5f5;
+    margin-top: 10px;
+    padding: 0 10px; /* padding awal saat tersembunyi */
+    border-radius: 5px;
+}
+
+/* Jika checkbox dicentang → tampil */
+.toggle-deskripsi:checked + .detail-btn + .deskripsi {
+    max-height: 300px; /* cukup besar agar muat tulisan */
+    padding: 10px; /* padding saat tampil */
+}
+
+/* Tombol detail */
+.detail-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 12px;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    user-select: none;
+    text-align: center;
+}
+
+.detail-btn:hover {
+    background: #444;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .col-4 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
